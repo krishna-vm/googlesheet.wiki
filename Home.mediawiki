@@ -1,9 +1,9 @@
 Welcome to the googlesheet wiki!
 
-clone project
-run xampp or else server
+1.clone project and
+2.run xampp or else server
 
-run these commands step by step
+3.run these commands step by step
  composer install
  npm install
  php artisan db:create googlesheet
